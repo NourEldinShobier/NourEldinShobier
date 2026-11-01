@@ -1,7 +1,5 @@
 # Hello, I'm Nour 👋
 
-> *"Nour means light. I've been trying to live up to the name."*
-
 I'm a Senior Software Engineer at [**Sofatutor**](https://www.sofatutor.com), turning ideas into clean, scalable solutions. I care about shipping products that matter, making technology work for people, and automating what shouldn't be manual.
 
 Been building open source since I was 16. Still at it.
