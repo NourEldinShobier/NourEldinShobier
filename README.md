@@ -14,7 +14,7 @@ Been building open source since I was 16. Still at it.
 
 **AI agent tooling**
 
-- [**teach-me**](https://github.com/NourEldinShobier/teach-me): Claude Code plugin that turns anything you want to learn into interactive lessons, narrated by local voices in English and Egyptian Arabic
+- [**teach-me**](https://github.com/NourEldinShobier/teach-me): Claude plugin that turns anything you want to learn into interactive lessons, narrated by local voices
 - [**claude-tuning**](https://github.com/NourEldinShobier/claude-tuning): one-command setup that makes Claude Code use fewer tokens
 - [**web-search**](https://github.com/NourEldinShobier/web-search): fast, token-efficient web research CLI for AI agents (web, news, Reddit, HN, GitHub, arXiv and more)
 - [**stash**](https://github.com/NourEldinShobier/stash): MCP server that indexes big outputs locally and returns only what the agent asks for
